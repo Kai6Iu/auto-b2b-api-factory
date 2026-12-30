@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Global Landed Cost & Tariff Batch Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Calculated SKU Landed Cost Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

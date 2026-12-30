@@ -1,0 +1,56 @@
+{
+  "title": "Global Landed Cost & Tariff Batch Calculator Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "shipments": {
+      "title": "Shipments / SKUs to Calculate",
+      "type": "array",
+      "description": "List of cross-border shipments or SKUs (up to 1,000 per run). Each item supports hsCode, origin (CN/VN/IN/MX/JP/DE), destination (US/EU/UK/CA/AU/JP), quantity, fobUnitUsd, freightUsd, insuranceUsd, retailUnitUsd, paymentFeePct, and incoterm (DDP/DDU).",
+      "editor": "json",
+      "prefill": [
+        {
+          "skuId": "SPK-01",
+          "hsCode": "8518.21",
+          "origin": "CN",
+          "destination": "US",
+          "quantity": 100,
+          "fobUnitUsd": 14.5,
+          "freightUsd": 185,
+          "insuranceUsd": 24,
+          "retailUnitUsd": 39.0,
+          "paymentFeePct": 3.4,
+          "incoterm": "DDP"
+        },
+        {
+          "skuId": "TEE-02",
+          "hsCode": "6109.10",
+          "origin": "VN",
+          "destination": "EU",
+          "quantity": 120,
+          "fobUnitUsd": 6.8,
+          "freightUsd": 145,
+          "insuranceUsd": 18,
+          "retailUnitUsd": 26.0,
+          "paymentFeePct": 3.2,
+          "incoterm": "DDP"
+        }
+      ]
+    },
+    "minMarginFloorPct": {
+      "title": "Target Minimum Net Margin Floor (%)",
+      "type": "number",
+      "description": "Used to compute targetMarginRetailUnitUsd and flag margin alerts.",
+      "default": 20,
+      "minimum": 0,
+      "maximum": 80
+    },
+    "useLiveFx": {
+      "title": "Fetch Live ECB FX Rates (Frankfurter API)",
+      "type": "boolean",
+      "description": "When enabled, fetches live European Central Bank FX rates for de minimis threshold conversions; falls back gracefully to dated ECB baseline if unreachable.",
+      "default": true
+    }
+  },
+  "required": ["shipments"]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "kai6iu-b2b-apis-mcp",
+  "version": "2.0.0",
+  "description": "Zero-dependency MCP Server connecting AI agents (Claude Desktop, Cursor, Windsurf, Antigravity) to 17 live B2B APIs on RapidAPI Hub: SEC EDGAR Financials, Crypto Arbitrage, URL-to-Markdown, Email MX/DMARC, Domain RDAP, CVE/EOL, Weather/AQI, Remote Jobs, SEO Audit & more.",
+  "type": "module",
+  "bin": {
+    "kai6iu-b2b-apis-mcp": "./index.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,8 @@
+{
+  "vendor-checked": {
+    "eventTitle": "Vendor Live Status Checked",
+    "eventDescription": "Charged once per vendor status & SLA telemetry check completed.",
+    "eventPriceUsd": 0.002,
+    "isPrimary": true
+  }
+}

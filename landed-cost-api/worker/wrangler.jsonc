@@ -1,0 +1,11 @@
+{
+  "name": "landed-cost-tariff-api",
+  "main": "index.js",
+  "compatibility_date": "2026-12-30",
+  "observability": {
+    "enabled": true,
+    "traces": {
+      "enabled": true
+    }
+  }
+}

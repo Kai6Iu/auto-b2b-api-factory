@@ -1,0 +1,55 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "Global Cross-Border Landed Cost & HS Tariff API",
+    "version": "1.0.0",
+    "description": "Deterministic 2026-2027 cross-border customs duty, Section 301 surcharge, de minimis eligibility, import VAT/GST, DDP vs DDU margin, and break-even retail price API with live ECB FX rates."
+  },
+  "paths": {
+    "/v1/corridors": {
+      "get": {
+        "summary": "List supported trade origins, destinations, and HS-6 catalog",
+        "responses": { "200": { "description": "Catalog of origins, destinations, and HS-6 codes" } }
+      }
+    },
+    "/v1/calculate": {
+      "post": {
+        "summary": "Calculate single or batch cross-border landed cost and DDP/DDU net margin",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "useLiveFx": { "type": "boolean", "default": true },
+                  "minMarginFloorPct": { "type": "number", "default": 20 },
+                  "shipments": {
+                    "type": "array",
+                    "items": {
+                      "type": "object",
+                      "required": ["hsCode", "origin", "destination", "quantity", "fobUnitUsd", "retailUnitUsd"],
+                      "properties": {
+                        "skuId": { "type": "string" },
+                        "hsCode": { "type": "string", "example": "8518.21" },
+                        "origin": { "type": "string", "example": "CN" },
+                        "destination": { "type": "string", "example": "US" },
+                        "quantity": { "type": "integer", "example": 100 },
+                        "fobUnitUsd": { "type": "number", "example": 14.5 },
+                        "freightUsd": { "type": "number", "example": 185 },
+                        "insuranceUsd": { "type": "number", "example": 24 },
+                        "retailUnitUsd": { "type": "number", "example": 39.0 },
+                        "incoterm": { "type": "string", "enum": ["DDP", "DDU"], "default": "DDP" }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Calculated landed cost records with SHA-256 digests" } }
+      }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "ai-cloud-vendor-status-pulse",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Live AI, Cloud & SaaS vendor operational status, incident telemetry, AI fallback routing flags, and 30-day SLA uptime estimator.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "global-landed-cost-tariff-calculator",
+  "title": "Global Cross-Border Landed Cost, Live ECB FX & HS Tariff Calculator (MCP)",
+  "description": "Batch-calculate 2026-2027 cross-border customs duties, US Section 301 surcharges, Section 321/EU IOSS/UK £135/CUSMA/AU/JP de minimis rules, import VAT/GST, DDP vs DDU net margins, and break-even retail prices with live ECB FX rates and SHA-256 audit digests.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

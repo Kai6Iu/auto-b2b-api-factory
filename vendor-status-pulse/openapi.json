@@ -1,0 +1,48 @@
+{
+  "openapi": "3.1.0",
+  "info": {
+    "title": "AI & Cloud Vendor Live Status & SLA Pulse API",
+    "version": "1.0.0",
+    "description": "Real-time operational health, active incidents, degraded components, AI fallback routing signals, and 30-day SLA uptime estimates across 21 major AI, Cloud, DevOps & SaaS vendors plus custom Statuspage URLs."
+  },
+  "paths": {
+    "/v1/vendors": {
+      "get": {
+        "summary": "List all 21 built-in verified AI and Cloud status providers",
+        "responses": { "200": { "description": "Catalog of monitored vendor IDs and official status page URLs" } }
+      }
+    },
+    "/v1/status": {
+      "get": {
+        "summary": "Check live status and 30-day SLA uptime for comma-separated vendor IDs",
+        "parameters": [
+          { "name": "vendors", "in": "query", "schema": { "type": "string", "example": "openai,anthropic,github,cloudflare" } },
+          { "name": "sla", "in": "query", "schema": { "type": "string", "enum": ["true", "false"], "default": "true" } },
+          { "name": "onlyDegraded", "in": "query", "schema": { "type": "string", "enum": ["true", "false"], "default": "false" } }
+        ],
+        "responses": { "200": { "description": "Normalized live vendor health & SLA report" } }
+      },
+      "post": {
+        "summary": "Batch-check built-in vendors and custom HTTPS Statuspage URLs",
+        "requestBody": {
+          "required": true,
+          "content": {
+            "application/json": {
+              "schema": {
+                "type": "object",
+                "properties": {
+                  "vendors": { "type": "array", "items": { "type": "string" }, "example": ["openai", "anthropic", "cloudflare", "github"] },
+                  "checkAllBuiltIn": { "type": "boolean", "default": false },
+                  "customStatusUrls": { "type": "array", "items": { "type": "string" } },
+                  "include30dSlaHistory": { "type": "boolean", "default": true },
+                  "onlyDegraded": { "type": "boolean", "default": false }
+                }
+              }
+            }
+          }
+        },
+        "responses": { "200": { "description": "Normalized live vendor health & 30-day SLA dataset" } }
+      }
+    }
+  }
+}

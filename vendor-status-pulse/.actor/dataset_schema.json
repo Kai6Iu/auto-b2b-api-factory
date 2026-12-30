@@ -1,0 +1,43 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "vendorId": { "type": "string" },
+      "vendorName": { "type": "string" },
+      "category": { "type": "string" },
+      "ok": { "type": "boolean" },
+      "indicator": { "type": "string" },
+      "statusDescription": { "type": "string" },
+      "fallbackRecommended": { "type": "boolean" },
+      "severityScore": { "type": "integer" },
+      "activeIncidentCount": { "type": "integer" },
+      "degradedComponentCount": { "type": "integer" },
+      "recent30dIncidentCount": { "type": "integer" },
+      "estimated30dDowntimeMinutes": { "type": "number" },
+      "estimated30dUptimePct": { "type": "number" },
+      "statusPageUrl": { "type": "string" },
+      "checkedAt": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Live Vendor Health & SLA Summary",
+      "transformation": {
+        "fields": [
+          "vendorId",
+          "vendorName",
+          "category",
+          "indicator",
+          "fallbackRecommended",
+          "activeIncidentCount",
+          "degradedComponentCount",
+          "estimated30dUptimePct",
+          "statusDescription"
+        ]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

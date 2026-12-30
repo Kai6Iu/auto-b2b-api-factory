@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-cloud-vendor-status-pulse",
+  "title": "AI & Cloud Vendor Live Status, Incident & SLA Health Monitor (MCP)",
+  "description": "Real-time operational health, active incidents, degraded components, AI fallback routing flags, and 30-day SLA outage estimates across 21 major AI, Cloud, DevOps & SaaS vendors (OpenAI, Anthropic, GitHub, Cloudflare, Vercel, Supabase, Twilio, Shopify, Linear, and custom Statuspage URLs).",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

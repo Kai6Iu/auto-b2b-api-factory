@@ -1,0 +1,8 @@
+{
+  "sku-calculated": {
+    "eventTitle": "SKU Landed Cost Calculated",
+    "eventDescription": "Charged once per successfully calculated cross-border SKU landed-cost, tariff, and DDP/DDU margin record.",
+    "eventPriceUsd": 0.005,
+    "isPrimary": true
+  }
+}

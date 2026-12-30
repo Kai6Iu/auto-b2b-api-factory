@@ -1,0 +1,48 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "skuId": { "type": "string" },
+      "ok": { "type": "boolean" },
+      "hsCode": { "type": "string" },
+      "origin": { "type": "string" },
+      "destination": { "type": "string" },
+      "incoterm": { "type": "string" },
+      "totalDutyUsd": { "type": "number" },
+      "importVatUsd": { "type": "number" },
+      "totalCustomsChargesUsd": { "type": "number" },
+      "landedCostPerUnitUsd": { "type": "number" },
+      "netProfitUsd": { "type": "number" },
+      "netMarginPct": { "type": "number" },
+      "breakEvenRetailUnitUsd": { "type": "number" },
+      "targetMarginRetailUnitUsd": { "type": "number" },
+      "deMinimisStatus": { "type": "string" },
+      "quoteDigestSha256": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Landed Cost & Margin Summary",
+      "transformation": {
+        "fields": [
+          "skuId",
+          "hsCode",
+          "origin",
+          "destination",
+          "incoterm",
+          "totalDutyUsd",
+          "importVatUsd",
+          "totalCustomsChargesUsd",
+          "landedCostPerUnitUsd",
+          "netProfitUsd",
+          "netMarginPct",
+          "breakEvenRetailUnitUsd",
+          "deMinimisStatus"
+        ]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

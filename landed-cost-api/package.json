@@ -1,0 +1,14 @@
+{
+  "name": "global-landed-cost-tariff-calculator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Zero-proxy, deterministic 2026-2027 global cross-border landed cost, HS-6 tariff, Section 301, de minimis & DDP/DDU margin calculator with live ECB FX.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "license": "MIT"
+}

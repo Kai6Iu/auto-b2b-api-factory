@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Vendor Status Pulse Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Normalized Vendor Status & SLA Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

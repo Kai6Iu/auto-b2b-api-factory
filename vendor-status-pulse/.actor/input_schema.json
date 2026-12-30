@@ -1,0 +1,39 @@
+{
+  "title": "AI & Cloud Vendor Status Pulse Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "vendors": {
+      "title": "Built-in Vendors to Monitor",
+      "type": "array",
+      "description": "Select built-in vendor IDs (leave empty to check the default AI + Cloud core pack: openai, anthropic, github, cloudflare, vercel, supabase, twilio).",
+      "editor": "stringList",
+      "prefill": ["openai", "anthropic", "github", "cloudflare", "vercel", "supabase", "twilio"]
+    },
+    "checkAllBuiltIn": {
+      "title": "Check All 21 Built-In Vendors",
+      "type": "boolean",
+      "description": "Override vendor selection and monitor all 21 verified AI, Cloud, DevOps, and SaaS vendors in parallel.",
+      "default": false
+    },
+    "customStatusUrls": {
+      "title": "Custom Statuspage Base URLs",
+      "type": "array",
+      "description": "Optional extra Atlassian Statuspage base URLs (e.g. https://status.example.com). Must use HTTPS.",
+      "editor": "stringList",
+      "default": []
+    },
+    "include30dSlaHistory": {
+      "title": "Include 30-Day Incident & SLA Uptime Estimate",
+      "type": "boolean",
+      "description": "Also fetch /api/v2/incidents.json to calculate 30-day incident count, estimated downtime minutes, and SLA uptime percentage.",
+      "default": true
+    },
+    "onlyDegraded": {
+      "title": "Return Only Degraded / Outage Vendors",
+      "type": "boolean",
+      "description": "When enabled, outputs only vendors currently experiencing degraded performance, active incidents, or outages (ideal for scheduled Slack/n8n alert webhooks).",
+      "default": false
+    }
+  }
+}

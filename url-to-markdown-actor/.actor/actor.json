@@ -6,5 +6,9 @@
   "version": "1.0",
   "meta": { "templateId": "js-empty" },
   "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
   "dockerfile": "../Dockerfile"
 }

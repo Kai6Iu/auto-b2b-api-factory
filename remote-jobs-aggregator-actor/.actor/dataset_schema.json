@@ -4,30 +4,14 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "type": "object",
     "properties": {
-      "source": {
-        "type": "string"
-      },
-      "title": {
-        "type": "string"
-      },
-      "company": {
-        "type": "string"
-      },
-      "location": {
-        "type": "string"
-      },
-      "salary": {
-        "type": "string"
-      },
-      "publishedAt": {
-        "type": "string"
-      },
-      "applyUrl": {
-        "type": "string"
-      },
-      "realtimeRestApi": {
-        "type": "string"
-      }
+      "source": { "type": ["string", "null"] },
+      "title": { "type": ["string", "null"] },
+      "company": { "type": ["string", "null"] },
+      "location": { "type": ["string", "null"] },
+      "salary": { "type": ["string", "null"] },
+      "publishedAt": { "type": ["string", "null"] },
+      "applyUrl": { "type": ["string", "null"] },
+      "realtimeRestApi": { "type": ["string", "null"] }
     }
   },
   "views": {

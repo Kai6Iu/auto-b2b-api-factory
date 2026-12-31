@@ -137,6 +137,27 @@ const TOOLS = [
     host: "ai-cloud-vendor-live-status-sla-pulse.p.rapidapi.com",
     path: "/v1/status",
     inputSchema: { type: "object", properties: { vendors: { type: "string", description: "Comma-separated vendor slugs, e.g. openai,anthropic,github,cloudflare" } } }
+  },
+  {
+    name: "lookup_barcode_nutrition",
+    description: "Validate EAN-13/UPC-A/GTIN-14 check digits and lookup live product name, brand, Nutri-Score, allergens & nutrition facts per 100g.",
+    host: "global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com",
+    path: "/v1/lookup",
+    inputSchema: { type: "object", required: ["code"], properties: { code: { type: "string", description: "UPC/EAN barcode digits, e.g. 3017620422003" } } }
+  },
+  {
+    name: "lookup_academic_doi",
+    description: "Lookup live CrossRef scholarly metadata, citation count & auto-formatted APA citation by DOI.",
+    host: "academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com",
+    path: "/v1/doi",
+    inputSchema: { type: "object", required: ["doi"], properties: { doi: { type: "string", description: "DOI string, e.g. 10.1038/nature12373" } } }
+  },
+  {
+    name: "redact_pii_and_secrets",
+    description: "Detect and redact emails, phones, Luhn credit cards, SSNs, IBANs, JWTs & OpenAI/AWS/GitHub/Stripe API keys before sending prompts to LLMs.",
+    host: "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com",
+    path: "/v1/redact",
+    inputSchema: { type: "object", required: ["text"], properties: { text: { type: "string", description: "Raw text or LLM prompt to redact" } } }
   }
 ];
 

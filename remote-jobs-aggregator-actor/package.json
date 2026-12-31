@@ -1,0 +1,14 @@
+{
+  "name": "global-remote-tech-jobs-aggregator",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Fetch live, deduplicated remote engineering, AI, DevOps, product & design jobs aggregated in real time from Remotive and Jobicy.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "license": "MIT"
+}

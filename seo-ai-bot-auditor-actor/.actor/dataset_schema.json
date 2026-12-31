@@ -4,27 +4,13 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "type": "object",
     "properties": {
-      "ok": {
-        "type": "string"
-      },
-      "url": {
-        "type": "string"
-      },
-      "httpStatus": {
-        "type": "string"
-      },
-      "seoScore": {
-        "type": "string"
-      },
-      "grade": {
-        "type": "string"
-      },
-      "title": {
-        "type": "string"
-      },
-      "realtimeRestApi": {
-        "type": "string"
-      }
+      "ok": { "type": "boolean" },
+      "url": { "type": ["string", "null"] },
+      "httpStatus": { "type": ["number", "null"] },
+      "seoScore": { "type": ["number", "null"] },
+      "grade": { "type": ["string", "null"] },
+      "title": { "type": ["string", "null"] },
+      "realtimeRestApi": { "type": ["string", "null"] }
     }
   },
   "views": {

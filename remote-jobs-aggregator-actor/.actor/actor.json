@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "global-remote-tech-jobs-aggregator",
+  "title": "Global Remote Tech, Engineering & AI Jobs Aggregator (Remotive + Jobicy)",
+  "description": "Fetch live, deduplicated remote engineering, AI, DevOps, product & design jobs aggregated in real time from Remotive and Jobicy.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

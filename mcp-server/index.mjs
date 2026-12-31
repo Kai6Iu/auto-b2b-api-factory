@@ -158,6 +158,41 @@ const TOOLS = [
     host: "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com",
     path: "/v1/redact",
     inputSchema: { type: "object", required: ["text"], properties: { text: { type: "string", description: "Raw text or LLM prompt to redact" } } }
+  },
+  {
+    name: "us_fda_food_drug_recalls",
+    description: "Search live official US FDA Class I/II/III food or drug enforcement safety recalls.",
+    host: "global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com",
+    path: "/v1/fda-recalls",
+    inputSchema: { type: "object", properties: { type: { type: "string", description: "food or drug" }, q: { type: "string" }, limit: { type: "integer" } } }
+  },
+  {
+    name: "us_fda_drug_label",
+    description: "Lookup official US FDA drug labels (brand/generic name, active ingredients, warnings & dosage).",
+    host: "global-barcode-upc-ean-product-nutrition-lookup-api.p.rapidapi.com",
+    path: "/v1/fda-drug",
+    inputSchema: { type: "object", required: ["name"], properties: { name: { type: "string", description: "Drug brand or generic name, e.g. advil" }, limit: { type: "integer" } } }
+  },
+  {
+    name: "lookup_book_isbn",
+    description: "Validate/convert ISBN-10 and ISBN-13 and fetch live book metadata & cover image from Open Library.",
+    host: "academic-papers-doi-citations-arxiv-search-api.p.rapidapi.com",
+    path: "/v1/isbn",
+    inputSchema: { type: "object", required: ["isbn"], properties: { isbn: { type: "string", description: "ISBN-10 or ISBN-13, e.g. 9780140328721" } } }
+  },
+  {
+    name: "validate_phone_e164",
+    description: "Validate and format international phone numbers to E.164 across 49 major economies.",
+    host: "llm-pii-redactor-secret-scanner-nlp-readability-api.p.rapidapi.com",
+    path: "/v1/phone",
+    inputSchema: { type: "object", required: ["number"], properties: { number: { type: "string", description: "Phone number, e.g. +819012345678" }, defaultCountry: { type: "string" } } }
+  },
+  {
+    name: "recent_earthquakes_usgs",
+    description: "Query live global seismic earthquakes, magnitudes, coordinates and tsunami alerts from USGS.",
+    host: "global-weather-forecast-air-quality-aqi-uv-index.p.rapidapi.com",
+    path: "/v1/earthquakes",
+    inputSchema: { type: "object", properties: { minMagnitude: { type: "number" }, limit: { type: "integer" } } }
   }
 ];
 

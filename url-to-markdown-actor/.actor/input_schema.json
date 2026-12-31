@@ -1,0 +1,21 @@
+{
+  "title": "URL to Clean Markdown Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "urls": {
+      "title": "URLs to convert to Markdown",
+      "type": "array",
+      "description": "List of public http/https URLs to extract into clean LLM-ready Markdown.",
+      "editor": "stringList",
+      "default": ["https://example.com"]
+    },
+    "maxChars": {
+      "title": "Max characters per page",
+      "type": "integer",
+      "description": "Maximum Markdown length returned per URL (500–100000).",
+      "default": 20000
+    }
+  },
+  "required": ["urls"]
+}

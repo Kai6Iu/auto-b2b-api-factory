@@ -1,12 +1,14 @@
 {
-  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-07-09/server.schema.json",
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "io.github.Kai6Iu/auto-b2b-api-factory",
-  "description": "20 live B2B Micro-APIs & 21-Tool MCP Server (US SEC EDGAR XBRL, Crypto Arbitrage, URL-to-Markdown, PII Redactor, Email MX/DMARC, Domain RDAP, CVE/EOL, Weather/AQI/Quakes, Remote Jobs, Barcode/FDA, Scholar/ISBN).",
+  "title": "Kai6Iu 20-in-1 B2B & AI Agent Edge APIs",
+  "description": "20 live APIs: SEC EDGAR, Crypto Arb, URL-to-Markdown, Email MX/DMARC, PII, Tariffs & AI Status.",
   "repository": {
     "url": "https://github.com/Kai6Iu/auto-b2b-api-factory",
     "source": "github"
   },
-  "version": "2.1.0",
+  "version": "2.2.1",
+  "websiteUrl": "https://kai6iu.github.io/",
   "remotes": [
     {
       "type": "streamable-http",

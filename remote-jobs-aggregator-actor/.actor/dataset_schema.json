@@ -1,0 +1,53 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "source": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "company": {
+        "type": "string"
+      },
+      "location": {
+        "type": "string"
+      },
+      "salary": {
+        "type": "string"
+      },
+      "publishedAt": {
+        "type": "string"
+      },
+      "applyUrl": {
+        "type": "string"
+      },
+      "realtimeRestApi": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "source",
+          "title",
+          "company",
+          "location",
+          "salary",
+          "publishedAt",
+          "applyUrl",
+          "realtimeRestApi"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

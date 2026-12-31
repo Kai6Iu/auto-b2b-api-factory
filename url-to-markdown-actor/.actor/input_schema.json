@@ -14,6 +14,7 @@
       "title": "Max characters per page",
       "type": "integer",
       "description": "Maximum Markdown length returned per URL (500–100000).",
+      "editor": "number",
       "default": 20000
     }
   },

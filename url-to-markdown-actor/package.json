@@ -1,0 +1,10 @@
+{
+  "name": "url-to-clean-markdown-rag-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Batch convert public web URLs into clean LLM-ready Markdown with word/token counts, headings & links for RAG, LangChain & n8n.",
+  "main": "src/main.js",
+  "scripts": { "start": "node src/main.js" },
+  "dependencies": { "apify": "^3.2.6" },
+  "license": "MIT"
+}

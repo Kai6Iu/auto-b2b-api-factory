@@ -1,0 +1,26 @@
+{
+  "title": "US SEC EDGAR Financials Extractor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "tickers": {
+      "title": "US Stock Tickers",
+      "type": "array",
+      "description": "List of US public stock tickers (e.g. AAPL, MSFT, NVDA, TSLA).",
+      "editor": "stringList",
+      "default": ["AAPL", "MSFT"]
+    },
+    "forms": {
+      "title": "Filing Forms",
+      "type": "string",
+      "description": "Comma-separated SEC form types to include.",
+      "default": "10-K,10-Q,8-K"
+    },
+    "filingsLimit": {
+      "title": "Max Filings per Ticker",
+      "type": "integer",
+      "default": 5
+    }
+  },
+  "required": ["tickers"]
+}

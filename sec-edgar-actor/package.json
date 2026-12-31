@@ -1,0 +1,10 @@
+{
+  "name": "us-sec-edgar-financials-filings-extractor",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Batch extract official US SEC EDGAR 10-K/10-Q/8-K filings and XBRL Revenue, Net Income, Diluted EPS, Total Assets & Cash by stock ticker.",
+  "main": "src/main.js",
+  "scripts": { "start": "node src/main.js" },
+  "dependencies": { "apify": "^3.2.6" },
+  "license": "MIT"
+}

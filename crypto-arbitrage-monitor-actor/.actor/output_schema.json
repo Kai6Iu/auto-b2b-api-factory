@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Multi-Exchange Crypto Spot & Arbitrage Spread Monitor (Kraken/Coinbase/Bitstamp) Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Dataset Results",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

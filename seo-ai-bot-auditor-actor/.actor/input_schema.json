@@ -1,0 +1,19 @@
+{
+  "title": "Bulk SEO & AI-Bot Audit Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "urls"
+  ],
+  "properties": {
+    "urls": {
+      "title": "Website URLs",
+      "type": "array",
+      "description": "Public URLs to audit (up to 50).",
+      "editor": "stringList",
+      "default": [
+        "https://example.com"
+      ]
+    }
+  }
+}

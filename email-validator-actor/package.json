@@ -1,0 +1,14 @@
+{
+  "name": "bulk-email-validator-disposable-mx-dmarc",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Batch-verify email lists with RFC syntax, 120+ disposable temp-mail detection, live Cloudflare DoH MX/SPF/DMARC checks & 0-100 deliverability scores.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "license": "MIT"
+}

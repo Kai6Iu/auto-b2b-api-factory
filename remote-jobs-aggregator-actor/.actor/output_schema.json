@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "Global Remote Tech, Engineering & AI Jobs Aggregator (Remotive + Jobicy) Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Dataset Results",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

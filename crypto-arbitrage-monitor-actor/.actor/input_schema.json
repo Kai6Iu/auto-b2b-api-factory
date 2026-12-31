@@ -1,0 +1,27 @@
+{
+  "title": "Crypto Arbitrage Monitor Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "symbols"
+  ],
+  "properties": {
+    "symbols": {
+      "title": "Crypto Symbols",
+      "type": "array",
+      "description": "Symbols to scan (e.g. BTC, ETH, SOL, XRP).",
+      "editor": "stringList",
+      "default": [
+        "BTC",
+        "ETH"
+      ]
+    },
+    "quote": {
+      "title": "Quote Currency",
+      "type": "string",
+      "description": "USD or EUR",
+      "editor": "textfield",
+      "default": "USD"
+    }
+  }
+}

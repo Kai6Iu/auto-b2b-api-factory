@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "multi-exchange-crypto-arbitrage-spread-monitor",
+  "title": "Multi-Exchange Crypto Spot & Arbitrage Spread Monitor (Kraken/Coinbase/Bitstamp)",
+  "description": "Compare real-time spot bid/ask prices across Kraken, Coinbase & Bitstamp and compute exact gross cross-exchange arbitrage spreads in USD and bps.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

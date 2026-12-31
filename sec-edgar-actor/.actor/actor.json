@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "us-sec-edgar-financials-filings-extractor",
+  "title": "US SEC EDGAR Company Filings & XBRL Financials Extractor",
+  "description": "Batch extract official US SEC.gov CIK profiles, 10-K/10-Q/8-K filing URLs, and structured annual/quarterly XBRL Revenue, Net Income, Diluted EPS, Assets & Cash by ticker.",
+  "version": "1.0",
+  "meta": { "templateId": "js-empty" },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

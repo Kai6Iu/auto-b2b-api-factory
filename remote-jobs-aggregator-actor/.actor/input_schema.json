@@ -1,0 +1,24 @@
+{
+  "title": "Remote Tech Jobs Search Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "query"
+  ],
+  "properties": {
+    "query": {
+      "title": "Search Keyword",
+      "type": "string",
+      "description": "Keyword filter (e.g. engineer, python, ai, react).",
+      "editor": "textfield",
+      "default": "engineer"
+    },
+    "limit": {
+      "title": "Max Jobs",
+      "type": "integer",
+      "description": "Max jobs returned (1-50).",
+      "editor": "number",
+      "default": 15
+    }
+  }
+}

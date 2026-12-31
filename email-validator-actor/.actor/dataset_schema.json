@@ -1,0 +1,49 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "ok": {
+        "type": "string"
+      },
+      "email": {
+        "type": "string"
+      },
+      "deliverable": {
+        "type": "string"
+      },
+      "deliverabilityScore": {
+        "type": "string"
+      },
+      "isDisposable": {
+        "type": "string"
+      },
+      "hasMx": {
+        "type": "string"
+      },
+      "realtimeRestApi": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "ok",
+          "email",
+          "deliverable",
+          "deliverabilityScore",
+          "isDisposable",
+          "hasMx",
+          "realtimeRestApi"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

@@ -1,0 +1,49 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "ok": {
+        "type": "string"
+      },
+      "url": {
+        "type": "string"
+      },
+      "httpStatus": {
+        "type": "string"
+      },
+      "seoScore": {
+        "type": "string"
+      },
+      "grade": {
+        "type": "string"
+      },
+      "title": {
+        "type": "string"
+      },
+      "realtimeRestApi": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "ok",
+          "url",
+          "httpStatus",
+          "seoScore",
+          "grade",
+          "title",
+          "realtimeRestApi"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

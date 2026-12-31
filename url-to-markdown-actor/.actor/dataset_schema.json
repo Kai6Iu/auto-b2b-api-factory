@@ -1,0 +1,27 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "ok": { "type": "boolean" },
+      "url": { "type": "string" },
+      "finalUrl": { "type": "string" },
+      "httpStatus": { "type": "integer" },
+      "title": { "type": "string" },
+      "wordCount": { "type": "integer" },
+      "estimatedTokens": { "type": "integer" },
+      "markdown": { "type": "string" },
+      "realtimeRestApi": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Extracted Markdown Pages",
+      "transformation": {
+        "fields": ["ok", "url", "httpStatus", "title", "wordCount", "estimatedTokens", "realtimeRestApi"]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

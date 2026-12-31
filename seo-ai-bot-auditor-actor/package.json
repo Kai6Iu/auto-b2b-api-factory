@@ -1,0 +1,14 @@
+{
+  "name": "bulk-onpage-seo-audit-ai-bot-checker",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Batch-audit websites for 0-100 on-page SEO score, meta/H1-H6/alt tags, HSTS headers, sitemap.xml & robots.txt AI crawler policies (GPTBot/ClaudeBot).",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "dependencies": {
+    "apify": "^3.2.6"
+  },
+  "license": "MIT"
+}

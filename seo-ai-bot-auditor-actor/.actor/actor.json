@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "bulk-onpage-seo-audit-ai-bot-checker",
+  "title": "Bulk On-Page SEO Audit, Sitemap & AI Crawler (GPTBot/ClaudeBot) Checker",
+  "description": "Batch-audit websites for 0-100 on-page SEO score, meta/H1-H6/alt tags, HSTS headers, sitemap.xml & robots.txt AI crawler policies (GPTBot/ClaudeBot).",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

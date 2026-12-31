@@ -1,0 +1,11 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "US SEC EDGAR Financials & Filings Output",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Extracted SEC EDGAR Financials Dataset",
+      "template": "{{links.apiDefaultDatasetUrl}}/items"
+    }
+  }
+}

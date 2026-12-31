@@ -1,0 +1,20 @@
+{
+  "title": "Bulk Email Validator Input",
+  "type": "object",
+  "schemaVersion": 1,
+  "required": [
+    "emails"
+  ],
+  "properties": {
+    "emails": {
+      "title": "Email Addresses",
+      "type": "array",
+      "description": "List of email addresses to validate (up to 100).",
+      "editor": "stringList",
+      "default": [
+        "hello@github.com",
+        "spam@mailinator.com"
+      ]
+    }
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "bulk-email-validator-disposable-mx-dmarc",
+  "title": "Bulk Email Validator, Disposable Burner Detector & Live MX/SPF/DMARC",
+  "description": "Batch-verify email lists with RFC syntax, 120+ disposable temp-mail detection, live Cloudflare DoH MX/SPF/DMARC checks & 0-100 deliverability scores.",
+  "version": "1.0",
+  "meta": {
+    "templateId": "js-empty"
+  },
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "dockerfile": "../Dockerfile"
+}

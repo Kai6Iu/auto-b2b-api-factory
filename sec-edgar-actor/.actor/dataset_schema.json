@@ -1,0 +1,24 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "ok": { "type": "boolean" },
+      "ticker": { "type": "string" },
+      "cik": { "type": "string" },
+      "name": { "type": "string" },
+      "sicDescription": { "type": "string" },
+      "realtimeRestApi": { "type": "string" }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "SEC EDGAR Companies & Financials",
+      "transformation": {
+        "fields": ["ok", "ticker", "cik", "name", "sicDescription", "realtimeRestApi"]
+      },
+      "display": { "component": "table" }
+    }
+  }
+}

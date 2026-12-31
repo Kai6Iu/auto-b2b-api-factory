@@ -4,27 +4,13 @@
     "$schema": "http://json-schema.org/draft-07/schema#",
     "type": "object",
     "properties": {
-      "ok": {
-        "type": "string"
-      },
-      "email": {
-        "type": "string"
-      },
-      "deliverable": {
-        "type": "string"
-      },
-      "deliverabilityScore": {
-        "type": "string"
-      },
-      "isDisposable": {
-        "type": "string"
-      },
-      "hasMx": {
-        "type": "string"
-      },
-      "realtimeRestApi": {
-        "type": "string"
-      }
+      "ok": { "type": "boolean" },
+      "email": { "type": ["string", "null"] },
+      "deliverable": { "type": ["boolean", "null"] },
+      "deliverabilityScore": { "type": ["number", "null"] },
+      "isDisposable": { "type": ["boolean", "null"] },
+      "hasMx": { "type": ["boolean", "null"] },
+      "realtimeRestApi": { "type": ["string", "null"] }
     }
   },
   "views": {

@@ -14,11 +14,14 @@
       "title": "Filing Forms",
       "type": "string",
       "description": "Comma-separated SEC form types to include.",
+      "editor": "textfield",
       "default": "10-K,10-Q,8-K"
     },
     "filingsLimit": {
       "title": "Max Filings per Ticker",
       "type": "integer",
+      "description": "Maximum number of recent SEC filings per ticker.",
+      "editor": "number",
       "default": 5
     }
   },

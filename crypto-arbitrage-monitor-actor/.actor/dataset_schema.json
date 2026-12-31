@@ -1,0 +1,45 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "http://json-schema.org/draft-07/schema#",
+    "type": "object",
+    "properties": {
+      "ok": {
+        "type": "string"
+      },
+      "symbol": {
+        "type": "string"
+      },
+      "quote": {
+        "type": "string"
+      },
+      "consensusPrice": {
+        "type": "string"
+      },
+      "venueCount": {
+        "type": "string"
+      },
+      "realtimeRestApi": {
+        "type": "string"
+      }
+    }
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "ok",
+          "symbol",
+          "quote",
+          "consensusPrice",
+          "venueCount",
+          "realtimeRestApi"
+        ]
+      },
+      "display": {
+        "component": "table"
+      }
+    }
+  }
+}

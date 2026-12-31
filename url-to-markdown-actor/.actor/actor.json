@@ -1,0 +1,10 @@
+{
+  "actorSpecification": 1,
+  "name": "url-to-clean-markdown-rag-extractor",
+  "title": "URL to Clean Markdown & AI Article Extractor (RAG / LLM Ready)",
+  "description": "Batch-convert public web pages into clean LLM-ready Markdown with headings, links, word counts, reading time and estimated token counts. Zero proxy required.",
+  "version": "1.0",
+  "meta": { "templateId": "js-empty" },
+  "input": "./input_schema.json",
+  "dockerfile": "../Dockerfile"
+}

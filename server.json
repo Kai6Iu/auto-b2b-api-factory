@@ -7,8 +7,17 @@
     "url": "https://github.com/Kai6Iu/auto-b2b-api-factory",
     "source": "github"
   },
-  "version": "2.2.1",
+  "version": "2.2.2",
   "websiteUrl": "https://kai6iu.github.io/",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/Kai6Iu/Kai6Iu.github.io/main/icons/02_status.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "512x512"
+      ]
+    }
+  ],
   "remotes": [
     {
       "type": "streamable-http",

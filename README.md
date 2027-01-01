@@ -57,3 +57,22 @@ This repository includes a zero-dependency Node.js 18+ MCP server (`mcp-server/i
 ## License
 
 MIT License.
+
+## Remote Streamable HTTP MCP (Zero Install — Free Trial + `X-RapidAPI-Key` PRO)
+
+- **Free Demo**: **6 free live tool calls/day per IP per server** (catalog `list_all_20_b2b_apis` is always free).
+- **Unlimited Production PRO ($2.99–$4.99/mo)**: Subscribe on [RapidAPI Hub](https://kai6iu.github.io/mcp-servers/) and pass header `X-RapidAPI-Key: YOUR_KEY` (or `Authorization: Bearer YOUR_KEY`).
+- **All 8 Official MCP Servers**: https://kai6iu.github.io/mcp-servers/
+
+```json
+{
+  "mcpServers": {
+    "kai6iu-dir-main": {
+      "url": "https://kai6iu-api-directory.pages.dev/mcp",
+      "headers": {
+        "X-RapidAPI-Key": "YOUR_RAPIDAPI_KEY"
+      }
+    }
+  }
+}
+```

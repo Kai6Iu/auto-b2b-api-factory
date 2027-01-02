@@ -20,9 +20,16 @@ When OpenAI, Anthropic, Cloudflare, GitHub, Vercel, Supabase, or Twilio degrades
 - **Comms & Productivity**: `twilio`, `discord`, `zoom`, `linear`, `notion`, `figma`, `jira`, `dropbox`, `reddit`
 - **Custom Statuspages**: Pass any HTTPS Statuspage v2 base URL in `customStatusUrls` (private/loopback SSRF addresses are automatically rejected).
 
-## Fast, Zero-Proxy, Pay-Per-Event Pricing
+## Need Real-Time REST API, Slack/n8n Webhooks or Claude/Cursor MCP?
 
-- **Pricing**: Only **\$0.002 per vendor checked** (`vendor-checked` event — \$2.00 per 1,000 live checks). Unreachable or rejected URLs are never billed.
+Monitor OpenAI, Anthropic, Cloudflare, GitHub, Vercel, Supabase & 15 more cloud providers with sub-100ms JSON responses on **RapidAPI Hub** (Free tier + **\$4.99/mo PRO**):
+- **Subscribe on RapidAPI (\$4.99/mo PRO, Free Tier Included)**: https://rapidapi.com/JackyLiu-boRo32sc0/api/ai-cloud-vendor-live-status-sla-pulse
+- **Free Live 21-Vendor Outage Status Board**: https://kai6iu-pro-apps.pages.dev/ai-status-board/
+- **Official MCP Registry (Zero-Install Streamable HTTP)**: `https://kai6iu-mcp-trade-status.pages.dev/mcp`
+- **All 20 Live Developer & AI Agent APIs**: https://kai6iu.github.io/
+
+## Fast, Zero-Proxy Live Status Architecture
+
 - **Zero Proxies & Sub-2-Second Runs**: Direct official JSON API calls with bounded concurrency — zero browser overhead, zero selector breakage.
 - **MCP Native**: Exposes clean structured JSON output ready for Claude, Cursor, LangGraph, CrewAI, and Apify MCP clients.
 

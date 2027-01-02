@@ -18,9 +18,16 @@ Unlike LLM guesses that hallucinate percentages, this Actor computes every figur
 - **Destinations**: United States (`US`), European Union (`EU`), United Kingdom (`UK`), Canada (`CA`), Australia (`AU`), Japan (`JP`)
 - **12 High-Volume DTC HS-6 Categories**: Bluetooth speakers (`8518.21`), mechanical keyboards (`8471.60`), lithium power banks (`8507.60`), LED lighting (`9405.42`), cotton T-shirts (`6109.10`), athletic footwear (`6404.11`), ceramic tableware (`6912.00`), insulated flasks (`9617.00`), travel backpacks (`4202.92`), skincare (`3304.99`), baby strollers (`8715.00`), and portable solar panels (`8541.43`).
 
-## Pay-Per-Event Pricing & Zero Compute Waste
+## Need Sub-100ms Real-Time REST API, Dify/n8n or Claude/Cursor MCP?
 
-- **Pricing**: Pay only per successfully calculated SKU (`sku-calculated`, \$0.005/SKU — \$5 per 1,000 SKUs). Invalid rows are never billed.
+Skip Actor cold-start latency with our 24/7 Cloudflare Global Edge REST API on **RapidAPI Hub** (Free tier + **\$4.99/mo PRO**):
+- **Subscribe on RapidAPI (\$4.99/mo PRO, Free Tier Included)**: https://rapidapi.com/JackyLiu-boRo32sc0/api/global-landed-cost-hs-tariff-api
+- **Free Live Interactive Sourcing Simulator (CN vs VN vs MX vs IN + CSV Export)**: https://kai6iu-pro-apps.pages.dev/tariff-margin-simulator/
+- **Official MCP Registry (Zero-Install Streamable HTTP)**: `https://kai6iu-mcp-trade-status.pages.dev/mcp`
+- **All 20 Live Developer & AI Agent APIs**: https://kai6iu.github.io/
+
+## Fast, Zero-Proxy Deterministic Engine
+
 - **Speed**: Pure HTTP + deterministic math (no headless browser, no residential proxies), finishing 1,000 SKUs in under 2 seconds.
 - **AI Agent & MCP Ready**: Strict JSON input/output schemas work natively with Apify MCP, n8n, Make, Zapier, and automated repricing pipelines.
 
